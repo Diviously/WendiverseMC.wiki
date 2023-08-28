@@ -3,10 +3,13 @@
 - Chest protection.
 - Proximity voice chat.
 - Pokepedia guidebook.
+- Trading and breeding.
+- Super Mario Party area.
 - Allows cracked players to join.
 - Furniture items for home needs.
-- Tons of Fakemon made by the community.
-- Some unreleased Pokemon not available in the mod yet.
+- DIY transportation. (cable cars, trains, cars, etc)
+- Most of the unreleased Pokemon not available in the current mod release yet.
+- Tons of Fakemon made by the community and the ones from Xenoverse: Per Aspera Ad Astra.
 
 # Requirements
 - Minecraft Fabric 1.19.2 (https://maven.fabricmc.net/net/fabricmc/fabric-installer/0.11.2/fabric-installer-0.11.2.exe)
