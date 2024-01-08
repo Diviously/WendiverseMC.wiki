@@ -1,0 +1,1 @@
+Here is the list of Pokemon that's available on the server but not included in the base Cobblemon mod.
