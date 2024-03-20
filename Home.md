@@ -12,7 +12,7 @@
 - Tons of Fakemon made by the community and the ones from Xenoverse: Per Aspera Ad Astra.
 
 # Requirements
-- Minecraft Fabric 1.19.2 (https://maven.fabricmc.net/net/fabricmc/fabric-installer/0.11.2/fabric-installer-0.11.2.exe)
+- Minecraft Fabric 1.20.1.
 - The mod pack in this repository.
 - The server's resource pack.
 
