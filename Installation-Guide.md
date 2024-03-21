@@ -1,8 +1,6 @@
 # 1. Install Fabric.
 [Download Fabric here.](https://maven.fabricmc.net/net/fabricmc/fabric-installer/1.0.0/fabric-installer-1.0.0.exe)
-
-![](https://cdn.discordapp.com/attachments/531358001467228160/1145764390453399624/image.png)
-
+<br>
 Make sure the tab is sent to **Client** and the version being **1.20.1**, with loader version being **0.15.7**.
 <br>Click install once you're ready.
 
