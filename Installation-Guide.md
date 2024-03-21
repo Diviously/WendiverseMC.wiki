@@ -1,10 +1,10 @@
 # 1. Install Fabric.
-[Download Fabric here.](https://maven.fabricmc.net/net/fabricmc/fabric-installer/0.11.2/fabric-installer-0.11.2.exe)
+[Download Fabric here.](https://maven.fabricmc.net/net/fabricmc/fabric-installer/1.0.0/fabric-installer-1.0.0.exe)
 
 ![](https://cdn.discordapp.com/attachments/531358001467228160/1145764390453399624/image.png)
 
-Make sure the tab is sent to **Client** and the version being **1.19.2**.
-<br>DO NOT touch the loader version. Click install once you're ready.
+Make sure the tab is sent to **Client** and the version being **1.20.1**, with loader version being **0.15.7**.
+<br>Click install once you're ready.
 
 # 2. Download the mod pack.
 The files (mods-part1-4) are available in the [Releases](https://github.com/Diviously/DeviousLeagueMC/releases/tag/assets).
