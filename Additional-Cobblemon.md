@@ -2,9 +2,9 @@ Here is the list of Pokemon that's available on the server but not included in t
 
 # CindyMons (made by Spirit-Cindy)
 Tyranitar, Arceus, Deoxys, Deoxys-Attack, Deoxys-Defense, Deoxys-Speed, Diancie, Ferrothorn, Latias, Latios, Mega Beedrill, Mega Blastoise, Mega Blaziken, Mega Diancie, Mega Gallade, Mega Gardevoir, Mega Gengar, Mega Latias, Mega Latios, Mega Lucario, Mega Metagross, Mega Mewtwo-X, Mega Mewtwo-Y, Mega Salamence, Mega Swampert, Miraidon, Regice, Regigigas, Regirock, Registeel, Sneasler, Iron Moth, Iron Thorns,
-## Fakemon
+### Fakemon
 Mysticara, Mysticara-Angel, Mysticara-Fallen, Armored Mewtwo, Iron Champ, Mega Machamp, Shadow Lugia
-## Fakemon (Pokemon Xenoverse)
+### Fakemon (Pokemon Xenoverse)
 Gengar-X, Tyranitar-X, Mega Weavile
 
 # GabenMons (made by The Gaben)
